@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-01T12:28:49+00:00",
+  "sample_window_seconds": 75,
+  "alloy_scrapes": [
+    true,
+    true
+  ],
+  "local_status": "pass",
+  "node": {
+    "network": "clarke",
+    "validator_identity": "matches",
+    "health": "healthy",
+    "sync": "synced",
+    "blocks_behind": 0,
+    "status": "pass"
+  },
+  "prometheus_scrape_target": {
+    "instance": "matches",
+    "network_label": "not_observed",
+    "route_to_writer": "direct",
+    "scrape_target": "up",
+    "status": "pass"
+  },
+  "loki_journal_source": {
+    "instance": "matches",
+    "network_label": "clarke",
+    "route_to_writer": "direct",
+    "status": "pass"
+  },
+  "source_instance_labels": "same",
+  "prometheus_writer": {
+    "status": "pass",
+    "alloy_restart_observed": false,
+    "counter_deltas": {
+      "sent": 1007,
+      "failed": 0,
+      "retried": 0
+    }
+  },
+  "loki_writer": {
+    "status": "pass",
+    "alloy_restart_observed": false,
+    "counter_deltas": {
+      "sent": 5,
+      "dropped": 0,
+      "retried": 0
+    }
+  },
+  "operator_reported": {
+    "foundation_metrics": "unknown",
+    "foundation_logs": "unknown",
+    "portal_node": "unknown"
+  }
+}
